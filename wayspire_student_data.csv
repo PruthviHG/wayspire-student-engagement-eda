@@ -1,0 +1,264 @@
+Student_ID,Program,Enrollment_Date,Completion_Status,Quiz_Score,Attendance_Rate (%),Project_Submitted,Fees_Status,State
+WSP001,Cyber Security,2024-06-12,Completed,86.0,99.6,Yes,Paid,Telangana
+WSP002,Business Analytics,2025-02-05,In Progress,54.0,77.4,Yes,Paid,Delhi
+WSP003,Data Science,2024-11-11,In Progress,88.0,87.4,No,Paid,Punjab
+WSP004,Web Development,2024-08-28,Completed,62.0,76.1,Yes,Paid,Gujarat
+WSP005,Cloud Computing,2024-02-26,Completed,59.0,90.1,Yes,Paid,Gujarat
+WSP006,AI/ML,2024-02-26,In Progress,,85.7,Yes,Unpaid,Delhi
+WSP007,AI/ML,2024-01-18,Completed,95.0,88.7,No,Paid,Delhi
+WSP008,AI/ML,2025-01-09,In Progress,87.0,87.8,No,Paid,Maharashtra
+WSP009,Web Development,2024-08-29,Completed,,83.9,Yes,Paid,Karnataka
+WSP010,Web Development,2024-10-28,Dropped,60.0,70.4,No,Paid,Gujarat
+WSP011,AI/ML,2024-01-07,Completed,81.0,100.0,Yes,Paid,Gujarat
+WSP012,AI/ML,2025-02-14,In Progress,89.0,70.6,No,Paid,Haryana
+WSP013,Cloud Computing,2024-12-28,In Progress,68.0,69.7,No,Paid,Haryana
+WSP014,Cloud Computing,2024-03-22,Completed,90.0,99.6,Yes,Unpaid,Tamil Nadu
+WSP015,Web Development,2024-03-09,Completed,97.0,100.0,Yes,Paid,West Bengal
+WSP016,Web Development,2024-03-10,In Progress,66.0,68.7,No,Paid,Rajasthan
+WSP017,AI/ML,2024-05-10,In Progress,61.0,70.0,No,Paid,Gujarat
+WSP018,Cyber Security,2024-07-27,In Progress,63.0,71.6,No,Paid,Maharashtra
+WSP019,AI/ML,2024-06-30,Completed,68.0,77.2,Yes,Paid,Delhi
+WSP020,AI/ML,2024-05-02,In Progress,,64.0,No,Paid,Karnataka
+WSP021,Cloud Computing,2024-09-04,In Progress,68.0,63.0,No,Paid,Rajasthan
+WSP022,Web Development,2024-02-18,Completed,73.0,81.9,Yes,Paid,Telangana
+WSP023,Web Development,2024-05-03,Completed,85.0,87.7,Yes,Paid,Maharashtra
+WSP024,Data Science,2024-06-09,Completed,77.0,89.9,Yes,Paid,Uttar Pradesh
+WSP025,Cyber Security,2024-07-07,Completed,86.0,100.0,Yes,Paid,Telangana
+WSP026,Data Science,2024-12-08,In Progress,35.0,63.0,Yes,Unpaid,Maharashtra
+WSP027,Web Development,2024-03-17,In Progress,87.0,86.8,No,Unpaid,Karnataka
+WSP028,Cyber Security,2024-07-24,Dropped,48.0,41.1,No,Unpaid,Uttar Pradesh
+WSP029,Web Development,2024-08-25,Completed,88.0,87.6,Yes,Paid,Tamil Nadu
+WSP030,Cyber Security,2024-01-15,Completed,46.0,93.4,Yes,Paid,West Bengal
+WSP031,Data Science,2024-09-01,Dropped,57.0,24.8,No,Paid,Tamil Nadu
+WSP032, Data Science ,2024-03-04,Completed,77.0,91.1,Yes,Unpaid,Gujarat
+WSP033,Cloud Computing,2024-01-20,Completed,91.0,89.3,Yes,Paid,Tamil Nadu
+WSP034,Web Development,2025-02-04,Dropped,40.0,53.9,No,Unpaid,Tamil Nadu
+WSP035,Data Science,2025-02-12,Dropped,57.0,50.2,No,Paid,Kerala
+WSP036,Cyber Security,2024-12-18,In Progress,72.0,100.0,No,Paid,Delhi
+WSP037,AI/ML,2024-05-10,Completed,66.0,82.9,Yes,Paid,Karnataka
+WSP038,Data Science,2024-01-30,Completed,97.0,83.8,Yes,Unpaid,Karnataka
+WSP039,Cyber Security,2024-10-14,Completed,71.0,83.0,Yes,Paid,West Bengal
+WSP040,Data Science,2024-07-03,Completed,76.0,83.6,Yes,Paid,Telangana
+WSP041,Data Science,2024-02-10,Completed,83.0,82.9,Yes,Unpaid,Uttar Pradesh
+WSP042,Cyber Security,2024-07-18,Completed,89.0,97.5,Yes,Paid,Maharashtra
+WSP043,Cyber Security,2024-01-11,Completed,86.0,99.4,Yes,Paid,Karnataka
+WSP044,Cyber Security,2025-01-22,In Progress,67.0,68.2,No,Paid,Karnataka
+WSP045,AI/ML,2024-04-14,Completed,100.0,81.3,Yes,Paid,Maharashtra
+WSP046,Business Analytics,2024-10-01,Dropped,52.0,53.5,No,Unpaid,Telangana
+WSP047,Web Development,2024-05-14,Completed,76.0,83.6,Yes,Paid,Delhi
+WSP048,Web Development,2024-07-25,Completed,93.0,93.1,Yes,Unpaid,Delhi
+WSP049,AI/ML,2024-08-03,In Progress,82.0,77.4,Yes,Paid,Kerala
+WSP050,Data Science,2024-03-10,Completed,82.0,75.9,Yes,Unpaid,Maharashtra
+WSP051,Web Development,2025-02-14,In Progress,88.0,93.6,Yes,Paid,Tamil Nadu
+WSP052,Data Science,2024-12-03,In Progress,69.0,96.6,Yes,Paid,West Bengal
+WSP053,Data Science,2025-01-31,Completed,93.0,83.1,Yes,Paid,Delhi
+WSP054,Business Analytics,2025-01-17,In Progress,50.0,70.3,No,Unpaid,Telangana
+WSP055,Cloud Computing,2024-08-28,Completed,82.0,90.3,No,Paid,Gujarat
+WSP056,AI/ML,2025-01-25,In Progress,61.0,79.0,No,Paid,Rajasthan
+WSP057,Web Development,2024-01-27,In Progress,72.0,82.9,No,Paid,Karnataka
+WSP058, Data Science ,2024-03-15,Completed,89.0,100.0,Yes,Paid,Rajasthan
+WSP059,Data Science,2024-01-14,Completed,79.0,86.6,Yes,Unpaid,Tamil Nadu
+WSP060,Data Science,2024-05-23,Completed,77.0,81.6,Yes,Paid,Maharashtra
+WSP061,Cyber Security,2024-06-16,Completed,,150.0,Yes,Paid,Delhi
+WSP062,AI/ML,2024-04-21,Completed,78.0,82.2,Yes,Paid,Haryana
+WSP063,AI/ML,2024-12-27,In Progress,64.0,74.6,No,Paid,Tamil Nadu
+WSP064,Data Science,2024-06-06,Dropped,81.0,77.3,No,Paid,Maharashtra
+WSP065,Business Analytics,2024-04-26,Completed,88.0,83.9,Yes,Paid,Telangana
+WSP066,AI/ML,2024-08-01,Completed,63.0,250.0,Yes,Paid,Maharashtra
+WSP067,Cyber Security,2024-02-19,Completed,84.0,87.9,Yes,Paid,Karnataka
+WSP068,Cyber Security,2024-12-15,Dropped,70.0,66.4,No,Unpaid,Karnataka
+WSP069,Web Development,2024-01-23,Completed,81.0,100.0,Yes,Paid,Karnataka
+WSP070,Data Science,2025-02-22,In Progress,80.0,68.6,Yes,Paid,Karnataka
+WSP071,Web Development,2024-12-02,Completed,72.0,84.1,Yes,Paid,Karnataka
+WSP072,AI/ML,2024-03-16,Completed,84.0,96.4,Yes,Paid,Telangana
+WSP073,Data Science,2024-01-02,Completed,78.0,93.5,Yes,Unpaid,Karnataka
+WSP074,Data Science,2024-12-21,Dropped,70.0,78.2,No,Unpaid,Maharashtra
+WSP075,Data Science,2024-10-28,Completed,67.0,92.7,Yes,Paid,Kerala
+WSP076,Data Science,2024-11-09,In Progress,47.0,70.7,No,Paid,Delhi
+WSP077,Cloud Computing,2024-12-01,Completed,99.0,92.7,Yes,Unpaid,Telangana
+WSP078,AI/ML,2024-01-23,Completed,73.0,96.9,Yes,Paid,Karnataka
+WSP079,Web Development,2024-06-06,Completed,69.0,94.6,Yes,Paid,Karnataka
+WSP080,Data Science,2024-02-07,Completed,54.0,92.1,Yes,Paid,Karnataka
+WSP081,Web Development,2025-01-08,Dropped,52.0,64.2,No,Unpaid,Karnataka
+WSP082,Web Development,2024-09-10,Completed,67.0,97.4,Yes,Paid,Maharashtra
+WSP083,data science,2024-05-26,Completed,100.0,99.1,Yes,Paid,Karnataka
+WSP084,Web Development,2024-01-20,Completed,92.0,93.2,Yes,Unpaid,Karnataka
+WSP085,Web Development,2024-05-14,Completed,67.0,86.7,Yes,Unpaid,Karnataka
+WSP086,Cyber Security,2024-05-22,Completed,100.0,89.2,Yes,Paid,Delhi
+WSP087,Cyber Security,2024-11-09,In Progress,89.0,89.5,No,Paid,Maharashtra
+WSP088,Data Science,2024-09-17,Completed,68.0,81.5,Yes,Paid,Delhi
+WSP089,Web Development,2025-01-15,Dropped,21.0,51.6,No,Unpaid,Tamil Nadu
+WSP090,cyber security,2024-07-12,Dropped,,37.9,No,Paid,Uttar Pradesh
+WSP091,Web Development,2024-02-09,Completed,60.0,88.2,Yes,Paid,Karnataka
+WSP092,Cloud Computing,2024-10-31,Completed,64.0,98.2,Yes,Unpaid,West Bengal
+WSP093,Cyber Security,2024-11-26,In Progress,81.0,77.3,No,Paid,Telangana
+WSP094,Data Science,2024-08-10,Completed,100.0,88.4,Yes,Paid,Karnataka
+WSP095,Data Science,2024-12-01,Completed,86.0,77.1,Yes,Unpaid,Kerala
+WSP096,Cyber Security,2024-07-18,Completed,88.0,94.0,Yes,Paid,Rajasthan
+WSP097,Data Science,2024-07-26,In Progress,80.0,82.7,No,Paid,Karnataka
+WSP098,Cyber Security,2024-06-29,Completed,95.0,100.0,Yes,Paid,Maharashtra
+WSP099,Business Analytics,2024-01-08,Completed,84.0,85.5,Yes,Paid,West Bengal
+WSP100,Cyber Security,2024-02-03,Completed,81.0,89.8,Yes,Paid,Uttar Pradesh
+WSP101,Web Development,2024-01-10,Completed,79.0,90.0,Yes,Paid,Karnataka
+WSP102,Cyber Security,2024-09-17,In Progress,80.0,93.9,Yes,Paid,Maharashtra
+WSP103,Web Development,2024-05-16,Completed,67.0,87.2,Yes,Unpaid,Delhi
+WSP104,Cyber Security,2024-07-22,Completed,75.0,90.2,Yes,Paid,Tamil Nadu
+WSP105,Business Analytics,2025-01-21,Dropped,34.0,55.9,No,Unpaid,Telangana
+WSP106,Web Development,2024-04-09,Completed,76.0,89.5,Yes,Paid,Delhi
+WSP107,Business Analytics,2024-06-23,Completed,62.0,84.4,Yes,Paid,Delhi
+WSP108,Cloud Computing,2024-11-23,In Progress,,77.3,No,Paid,Uttar Pradesh
+WSP109,Data Science,2024-03-30,Completed,85.0,96.6,Yes,Paid,Karnataka
+WSP110,Data Science,2024-01-24,Completed,88.0,79.8,Yes,Paid,Maharashtra
+WSP111,Data Science,2024-05-01,Completed,88.0,89.1,Yes,Paid,Uttar Pradesh
+WSP112,Data Science,2024-02-29,In Progress,43.0,66.6,Yes,Paid,Kerala
+WSP113,Data Science,2025-01-28,Dropped,50.0,66.5,No,Paid,Tamil Nadu
+WSP114,AI/ML,2024-12-18,In Progress,66.0,56.7,Yes,Paid,Tamil Nadu
+WSP115,Data Science,2024-09-15,In Progress,51.0,68.3,No,Unpaid,Karnataka
+WSP116,Web Development,2025-01-10,In Progress,68.0,79.5,No,Paid,Delhi
+WSP117,Cloud Computing,2024-12-16,In Progress,87.0,93.8,Yes,Paid,Tamil Nadu
+WSP118,Data Science,2024-03-11,In Progress,55.0,74.2,No,Paid,Maharashtra
+WSP119,AI/ML,2025-01-17,Completed,75.0,83.6,Yes,Paid,Maharashtra
+WSP120,Web Development,2024-07-31,Completed,69.0,100.0,Yes,Paid,Delhi
+WSP121,Data Science,2024-12-17,In Progress,,57.6,No,Paid,Karnataka
+WSP122,AI/ML,2025-01-18,Completed,68.0,70.4,Yes,Paid,Maharashtra
+WSP123,Cyber Security,2024-05-18,Completed,60.0,-5.0,No,Paid,Maharashtra
+WSP124,Cloud Computing,2024-02-04,Completed,79.0,84.0,Yes,Paid,Maharashtra
+WSP125,AI/ML,2024-03-29,Completed,71.0,79.8,Yes,Paid,Karnataka
+WSP126,AI/ML,2024-06-29,In Progress,80.0,83.5,Yes,Paid,Kerala
+WSP127,Web Development,2024-12-22,Dropped,52.0,49.4,No,Unpaid,Telangana
+WSP128,Data Science,2025-01-07,In Progress,79.0,68.2,No,Paid,Uttar Pradesh
+WSP129,AI/ML,2024-01-03,Completed,71.0,77.8,Yes,Paid,West Bengal
+WSP130,AI/ML,2024-07-23,Completed,76.0,95.0,Yes,Paid,Tamil Nadu
+WSP131,Business Analytics,2024-06-25,Completed,82.0,93.2,Yes,Paid,Karnataka
+WSP132,Web Development,2024-03-27,Completed,83.0,87.2,Yes,Paid,Tamil Nadu
+WSP133,Web Development,2024-02-09,Completed,86.0,100.0,Yes,Paid,Telangana
+WSP134,AI/ML,2024-05-30,Completed,71.0,79.4,No,Paid,Uttar Pradesh
+WSP135,Web Development,2025-02-01,In Progress,46.0,56.7,No,Paid,Delhi
+WSP136,Business Analytics,2024-05-21,Completed,65.0,82.5,Yes,Paid,Karnataka
+WSP137,Cloud Computing,2024-07-25,Completed,59.0,87.6,Yes,Paid,Maharashtra
+WSP138,Web Development,2024-10-25,Dropped,71.0,49.4,No,Paid,Delhi
+WSP139,AI/ML,2024-06-08,Completed,60.0,86.1,Yes,Paid,Telangana
+WSP140,AI/ML,2025-02-15,Completed,70.0,90.8,Yes,Paid,Tamil Nadu
+WSP141,Data Science,2025-02-10,Dropped,22.0,22.5,No,Unpaid,Maharashtra
+WSP142, Cloud Computing ,2024-04-11,Completed,95.0,99.6,Yes,Paid,Haryana
+WSP143,Web Development,2024-07-19,Dropped,42.0,43.5,No,Paid,Telangana
+WSP144,Cloud Computing,2024-05-08,Completed,98.0,96.9,Yes,Paid,Maharashtra
+WSP145,Web Development,2024-04-28,Completed,70.0,90.7,Yes,Unpaid,Karnataka
+WSP146,Cloud Computing,2024-01-12,Completed,83.0,91.7,Yes,Paid,Karnataka
+WSP147,Web Development,2024-09-02,Completed,,92.6,Yes,Paid,Maharashtra
+WSP148,Data Science,2024-07-20,Completed,100.0,91.6,Yes,Paid,Karnataka
+WSP149,Cloud Computing,2024-01-16,Completed,66.0,93.1,Yes,Paid,Karnataka
+WSP150,Data Science,2024-04-25,Completed,88.0,98.6,Yes,Paid,Maharashtra
+WSP151,Web Development,2025-01-21,Completed,85.0,89.6,Yes,Paid,Karnataka
+WSP152,Business Analytics,2024-04-04,Completed,86.0,93.7,Yes,Unpaid,Kerala
+WSP153,Business Analytics,2024-02-21,Dropped,43.0,43.4,No,Paid,Karnataka
+WSP154,Cyber Security,2024-07-17,Completed,83.0,99.5,No,Paid,Tamil Nadu
+WSP155,Cyber Security,2025-02-22,In Progress,62.0,66.9,No,Unpaid,Delhi
+WSP156,Web Development,2024-04-05,Completed,83.0,100.0,Yes,Paid,Haryana
+WSP157,Web Development,2024-10-07,Completed,88.0,87.7,Yes,Paid,Karnataka
+WSP158,Web Development,2024-11-26,Dropped,,19.2,No,Paid,Delhi
+WSP159,AI/ML,2024-04-03,Completed,71.0,89.0,Yes,Paid,Punjab
+WSP160,AI/ML,2024-11-09,In Progress,45.0,66.8,No,Paid,Gujarat
+WSP161,AI/ML,2024-06-09,Completed,80.0,94.7,Yes,Unpaid,Gujarat
+WSP162,AI/ML,2024-09-15,In Progress,93.0,67.2,No,Paid,Maharashtra
+WSP163,Data Science,2024-09-15,In Progress,54.0,69.6,No,Paid,Karnataka
+WSP164,Web Development,2024-07-30,In Progress,71.0,52.3,No,Paid,Telangana
+WSP165,Data Science,2024-01-28,Completed,94.0,84.4,Yes,Paid,Rajasthan
+WSP166,Cyber Security,2024-12-30,Completed,56.0,68.6,Yes,Unpaid,Tamil Nadu
+WSP167,Web Development,2024-05-20,Completed,75.0,75.3,Yes,Paid,Tamil Nadu
+WSP168,Cloud Computing,2024-03-11,In Progress,93.0,84.1,Yes,Paid,Maharashtra
+WSP169,web development,2024-01-13,In Progress,70.0,84.4,Yes,Paid,West Bengal
+WSP170,Data Science,2024-08-24,In Progress,69.0,80.1,Yes,Paid,Karnataka
+WSP171, Data Science ,2024-10-10,In Progress,52.0,63.4,No,Paid,Maharashtra
+WSP172,AI/ML,2024-01-06,Completed,64.0,87.6,Yes,Paid,Delhi
+WSP173,Cyber Security,2024-07-23,Completed,69.0,88.0,Yes,Paid,Tamil Nadu
+WSP174,Data Science,2024-03-29,In Progress,43.0,61.1,No,Paid,Maharashtra
+WSP175,Data Science,2024-09-21,Completed,85.0,100.0,Yes,Paid,Karnataka
+WSP176,AI/ML,2024-03-06,Completed,,95.0,Yes,Paid,Telangana
+WSP177,Data Science,2024-10-18,Completed,78.0,86.2,Yes,Paid,Maharashtra
+WSP178,Cloud Computing,2024-06-16,Completed,58.0,88.2,Yes,Paid,Telangana
+WSP179,AI/ML,2025-01-30,In Progress,73.0,77.5,No,Paid,Karnataka
+WSP180,Data Science,2024-02-17,Completed,75.0,71.7,Yes,Paid,Tamil Nadu
+WSP181,Data Science,2024-06-01,Completed,51.0,86.0,Yes,Paid,Tamil Nadu
+WSP182,Business Analytics,2024-02-06,Completed,77.0,82.5,Yes,Paid,Karnataka
+WSP183,web development,2025-01-26,In Progress,74.0,63.0,No,Paid,Maharashtra
+WSP184,Web Development,2025-01-12,In Progress,,71.6,No,Paid,Karnataka
+WSP185,AI/ML,2024-04-14,Completed,100.0,100.0,Yes,Unpaid,Karnataka
+WSP186,Business Analytics,2024-09-29,Completed,85.0,93.1,Yes,Paid,Haryana
+WSP187,Business Analytics,2024-12-22,In Progress,54.0,68.1,Yes,Paid,Maharashtra
+WSP188,ai/ml,2024-08-07,Completed,79.0,92.6,Yes,Paid,West Bengal
+WSP189,web development,2024-07-28,In Progress,86.0,91.8,No,Paid,Maharashtra
+WSP190,Data Science,2024-04-05,Completed,83.0,95.4,Yes,Paid,Uttar Pradesh
+WSP191,AI/ML,2024-01-29,Completed,83.0,88.5,Yes,Paid,West Bengal
+WSP192,Cyber Security,2025-01-18,Dropped,27.0,33.4,No,Unpaid,Telangana
+WSP193,Web Development,2025-01-19,In Progress,75.0,83.4,Yes,Paid,Delhi
+WSP194,Cloud Computing,2024-09-15,Completed,62.0,91.1,Yes,Unpaid,Delhi
+WSP195,Data Science,2024-05-31,Completed,80.0,95.2,Yes,Paid,Maharashtra
+WSP196,Web Development,2024-06-03,Completed,69.0,93.1,Yes,Paid,Rajasthan
+WSP197,Data Science,2024-11-07,In Progress,67.0,87.6,No,Unpaid,Gujarat
+WSP198,Web Development,2025-01-18,Completed,88.0,83.7,Yes,Paid,Punjab
+WSP199,Data Science,2025-01-15,In Progress,92.0,90.8,No,Paid,Karnataka
+WSP200,Data Science,2024-12-05,In Progress,,77.4,No,Paid,Uttar Pradesh
+WSP201,Data Science,2024-09-20,Completed,72.0,100.0,Yes,Paid,Rajasthan
+WSP202,Cyber Security,2024-01-26,Completed,69.0,82.5,Yes,Paid,Karnataka
+WSP203,AI/ML,2024-02-29,Completed,-20.0,100.0,Yes,Paid,Karnataka
+WSP204,Cyber Security,2025-01-18,Completed,79.0,89.6,Yes,Paid,Uttar Pradesh
+WSP205,Business Analytics,2024-09-01,In Progress,90.0,67.2,No,Paid,Tamil Nadu
+WSP206,web development,2024-01-03,Completed,79.0,84.1,Yes,Paid,Gujarat
+WSP207,Web Development,2024-01-31,Completed,77.0,85.4,Yes,Paid,Karnataka
+WSP208,Cloud Computing,2024-10-01,Completed,75.0,91.4,Yes,Paid,West Bengal
+WSP209,Data Science,2024-01-02,Completed,81.0,92.2,Yes,Paid,Maharashtra
+WSP210,Business Analytics,2024-02-29,Completed,72.0,83.4,No,Paid,Karnataka
+WSP211,Data Science,2024-08-04,In Progress,76.0,74.7,Yes,Paid,Karnataka
+WSP212,Business Analytics,2024-10-19,In Progress,96.0,100.0,Yes,Paid,Gujarat
+WSP213,Data Science,2024-09-25,Completed,76.0,100.0,Yes,Paid,Telangana
+WSP214, Cloud Computing ,2024-03-28,Completed,63.0,91.5,Yes,Paid,Tamil Nadu
+WSP215,Cyber Security,2024-10-31,Completed,55.0,88.3,Yes,Paid,Maharashtra
+WSP216,Business Analytics,2024-04-03,Completed,83.0,89.0,Yes,Paid,Kerala
+WSP217,Data Science,2024-05-23,In Progress,59.0,82.4,No,Paid,Delhi
+WSP218,Cyber Security,2024-11-18,Completed,45.0,79.8,Yes,Paid,Gujarat
+WSP219,Business Analytics,2024-09-24,Dropped,48.0,40.4,No,Paid,Delhi
+WSP220,Cyber Security,2025-01-03,In Progress,83.0,55.0,No,Paid,Delhi
+WSP221,Cyber Security,2024-09-28,Completed,79.0,91.2,Yes,Paid,Delhi
+WSP222,AI/ML,2024-08-13,Completed,90.0,93.2,Yes,Unpaid,Maharashtra
+WSP223,Web Development,2024-01-29,In Progress,64.0,69.2,No,Unpaid,Uttar Pradesh
+WSP224,Cyber Security,2024-06-09,Completed,84.0,100.0,Yes,Paid,Tamil Nadu
+WSP225,Cyber Security,2024-04-18,Completed,81.0,78.2,No,Paid,Maharashtra
+WSP226,Cloud Computing,2024-04-06,Completed,65.0,250.0,Yes,Paid,Kerala
+WSP227,Data Science,2025-02-15,In Progress,73.0,77.7,No,Paid,Delhi
+WSP228,web development,2024-06-18,Completed,86.0,96.4,Yes,Paid,Tamil Nadu
+WSP229,Business Analytics,2025-01-16,In Progress,74.0,95.2,No,Paid,Kerala
+WSP230,Cloud Computing,2024-09-14,Completed,86.0,84.3,Yes,Paid,Telangana
+WSP231,Web Development,2024-12-12,In Progress,74.0,87.9,Yes,Paid,Karnataka
+WSP232,Cyber Security,2024-07-20,Dropped,37.0,44.3,Yes,Paid,Rajasthan
+WSP233,Data Science,2024-08-17,Dropped,51.0,41.9,No,Paid,Telangana
+WSP234,Data Science,2024-07-17,Completed,71.0,95.1,Yes,Paid,Maharashtra
+WSP235,Web Development,2024-03-15,Completed,81.0,93.2,Yes,Unpaid,Karnataka
+WSP236,Web Development,2024-11-05,Dropped,27.0,16.6,No,Paid,West Bengal
+WSP237,cyber security,2024-04-26,Completed,98.0,99.8,Yes,Paid,Telangana
+WSP238,data science,2024-01-08,Completed,90.0,99.0,Yes,Paid,Tamil Nadu
+WSP239,Business Analytics,2024-09-22,Dropped,38.0,33.7,No,Unpaid,Kerala
+WSP240,Business Analytics,2024-03-07,Completed,,91.2,Yes,Paid,West Bengal
+WSP241,AI/ML,2025-01-31,In Progress,88.0,80.9,No,Paid,Karnataka
+WSP242,Cyber Security,2025-02-06,In Progress,76.0,78.1,No,Paid,Maharashtra
+WSP243,Web Development,2025-01-23,Dropped,40.0,35.1,No,Paid,Maharashtra
+WSP244,AI/ML,2024-06-10,Dropped,22.0,32.9,No,Paid,Uttar Pradesh
+WSP245,AI/ML,2024-01-05,In Progress,55.0,74.7,No,Paid,Karnataka
+WSP246,Data Science,2025-01-27,In Progress,74.0,89.1,No,Paid,Tamil Nadu
+WSP247,Cloud Computing,2024-06-29,In Progress,65.0,81.5,No,Paid,West Bengal
+WSP248,Cloud Computing,2025-02-12,Dropped,40.0,38.3,No,Paid,Kerala
+WSP249,Business Analytics,2025-02-11,In Progress,75.0,84.3,No,Unpaid,Maharashtra
+WSP250,AI/ML,2025-01-05,Dropped,25.0,5.0,No,Paid,Gujarat
+WSP251,Cyber Security,2024-05-04,Completed,,97.2,Yes,Paid,Karnataka
+WSP252,Web Development,2024-06-15,Completed,,74.1,Yes,Paid,Gujarat
+WSP253,Business Analytics,2025-01-04,In Progress,65.0,70.7,No,Paid,Karnataka
+WSP254,Cloud Computing,2024-05-17,Completed,47.0,79.0,Yes,Paid,Delhi
+WSP255,Data Science,2024-03-04,Completed,58.0,77.6,Yes,Paid,West Bengal
+WSP256,Data Science,2024-08-08,In Progress,76.0,88.9,Yes,Unpaid,Karnataka
+WSP257,Web Development,2025-01-30,In Progress,49.0,69.4,Yes,Paid,Maharashtra
+WSP258,AI/ML,2024-10-21,In Progress,78.0,79.2,Yes,Paid,Uttar Pradesh
+WSP259,Business Analytics,2024-08-14,Completed,95.0,87.6,Yes,Paid,Uttar Pradesh
+WSP260,Data Science,2024-01-30,Completed,94.0,91.8,Yes,Paid,Telangana
+WSP103,Web Development,2024-05-16,Completed,67.0,87.2,Yes,Unpaid,Delhi
+WSP246,Data Science,2025-01-27,In Progress,74.0,89.1,No,Paid,Tamil Nadu
+WSP195,Data Science,2024-05-31,Completed,80.0,95.2,Yes,Paid,Maharashtra
